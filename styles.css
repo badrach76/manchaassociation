@@ -12,3 +12,24 @@
 .member-product-area{margin:25px 0}.member-product-area>h3{color:#214d3b;margin:25px 0 8px}.member-product-area .form-card{box-shadow:none;border:1px solid #e8eee8;margin:15px 0;max-width:100%}.admin-product-record{display:grid;grid-template-columns:95px 1fr auto;align-items:center}.admin-product-thumb{width:95px;height:82px;border-radius:8px;overflow:hidden;background:#edf2ec}.admin-product-thumb img{width:100%;height:100%;object-fit:cover}.admin-product-copy p{font-size:11px;color:#7a887e;margin:5px 0}.admin-product-actions{display:flex;gap:4px;flex-wrap:wrap}.admin-product-actions button{white-space:nowrap}@media(max-width:700px){.admin-product-record{grid-template-columns:72px 1fr}.admin-product-thumb{width:72px;height:72px}.admin-product-actions{grid-column:1/-1}.admin-product-actions button{flex:1}}
 
 .news-ticker{background:#f7f4e9;border-bottom:1px solid #eee5cf}.ticker-inner{display:flex;align-items:center;gap:18px;padding:12px 0;font-size:12px}.ticker-inner>strong{white-space:nowrap;color:#214d3b}.ticker-window{overflow:hidden;white-space:nowrap;flex:1;color:#6b786e}.ticker-window div{display:inline-block;animation:tickerMove 24s linear infinite}.ticker-inner>a{white-space:nowrap;color:#9a762e;font-weight:800}@keyframes tickerMove{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}.board-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.board-card{background:#fff;border:1px solid #e8eee8;border-radius:12px;padding:20px;box-shadow:0 8px 24px #183b2908}.board-card span{font-size:11px;color:#a47d31;font-weight:800}.board-card h3{font-size:17px;color:#214d3b;margin:7px 0}.board-card small{font-size:11px;color:#758178;line-height:1.8}.board-president{background:#214d3b;color:white}.board-president h3{color:#e5c77e}.board-president small{color:#e0e9e2}.recognition-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.recognition-card{background:white;border:1px solid #e8eee8;border-radius:10px;overflow:hidden}.recognition-card img{width:100%;height:190px;object-fit:contain;background:#f7f8f4}.recognition-card div{padding:14px}.recognition-card h3{font-size:15px;color:#214d3b;margin:0}.recognition-card p{font-size:12px}.media-thumb{width:86px;height:64px;object-fit:cover;border-radius:6px}.admin-record{gap:12px}.admin-record>div:first-child{flex:1}.admin-compose{max-width:760px}.admin-compose input[type=file]{background:#fff}.training-card{background:#fff;border:1px solid #e7eee8;border-radius:10px;padding:18px;margin:12px 0}.training-card h4{color:#214d3b;margin:0 0 6px}.training-card p{font-size:12px;color:#718078}.training-card a{color:#9a762e;font-weight:800;font-size:12px}@media(max-width:900px){.board-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.board-grid,.recognition-grid{grid-template-columns:1fr}.ticker-inner{gap:8px;font-size:10px}}
+
+/* عرض الصور بأبعادها الأصلية دون قص أو تمديد */
+.product-image{height:auto;min-height:220px;max-height:460px;display:flex;align-items:center;justify-content:center;padding:10px;background:#f5f3eb}
+.product-image img{width:100%;height:auto;max-height:440px;object-fit:contain;display:block}
+.product-image .product-placeholder{min-height:220px;width:100%}
+.admin-product-thumb{height:auto;min-height:82px;max-height:150px;display:flex;align-items:center;justify-content:center;padding:4px}
+.admin-product-thumb img{width:100%;height:auto;max-height:140px;object-fit:contain}
+.media-thumb{height:auto;max-height:110px;object-fit:contain;background:#f5f3eb}
+.recognition-card img{height:auto;max-height:360px;min-height:190px;object-fit:contain;display:block;width:100%;background:#f7f5ee}
+/* لمسات بصرية مستوحاة من العمارة والزخرفة التقليدية بقلعة السراغنة */
+:root{--heritage-green:#244b3b;--heritage-terracotta:#a65f43;--heritage-sand:#e9ddc5;--heritage-olive:#7c8050}
+body{background-color:#fbfaf6;background-image:radial-gradient(circle at 1px 1px,rgba(166,95,67,.055) 1px,transparent 1.5px);background-size:22px 22px}
+.site-header{border-bottom:3px solid var(--heritage-sand);background:rgba(255,255,255,.97)}
+.page-hero{background:linear-gradient(120deg,#1b3d31 0%,#315b45 58%,#80684c 100%);position:relative;isolation:isolate}
+.page-hero:after{content:"";position:absolute;z-index:-1;left:5%;bottom:-1px;width:150px;height:190px;opacity:.12;border:2px solid #f1dfb8;border-bottom:0;border-radius:80px 80px 0 0;box-shadow:0 0 0 12px rgba(241,223,184,.12),0 0 0 26px rgba(241,223,184,.08)}
+.info-card,.board-card,.form-card,.dashboard-card{border-color:#e8dfcf;box-shadow:0 8px 24px rgba(72,57,37,.045)}
+.info-card{border-top:3px solid #c4a66b}
+.section-soft{background:rgba(238,232,218,.62)}
+.footer{background:linear-gradient(125deg,#17372c,#254b3a 70%,#6c5943)}
+.btn-primary{background:var(--heritage-green)}
+.contact-item{border-bottom:1px solid #e8dfcf}
