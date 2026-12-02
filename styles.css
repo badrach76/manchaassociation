@@ -34,3 +34,9 @@
 .content-item{min-width:0}
 .content-item>div{min-width:0;flex:1}
 @media(max-width:600px){.news-cover-img{height:210px}.activity-cover-img{height:180px;width:100%}.content-item{flex-wrap:wrap}.date-pill{margin-right:auto}}
+
+/* توضيح المرحلة الحالية للجمعية وضوابط عرض الأهداف المستقبلية */
+.notice-panel{padding:18px 20px;margin:18px 0 24px;border:1px solid #e4e8dc;border-right:4px solid #b99a55;border-radius:12px;background:#f8f8f2;color:#59665d;line-height:1.95;font-size:13px}
+.notice-panel strong{display:block;color:#214d3b;font-size:15px;margin-bottom:5px}
+.notice-panel p{margin:0}
+.section-intro{max-width:780px;margin:10px auto 0;color:#718078;font-size:13px;line-height:2;text-align:center}
