@@ -14,7 +14,10 @@ $("#menuToggle")?.addEventListener("click",()=>$("#mainNav")?.classList.toggle("
 $$("#mainNav a").forEach(a=>a.addEventListener("click",()=>$("#mainNav")?.classList.remove("open")));
 async function insert(table,data){if(!db)throw new Error("لم يتم ربط قاعدة بيانات Supabase بعد. أضف بيانات الاتصال في app.js ثم أعد النشر.");const {error}=await db.from(table).insert(data);if(error)throw error;}
 const joinForm=$("#joinForm");
-joinForm?.addEventListener("submit",async e=>{e.preventDefault();const d=dataOf(joinForm);try{await insert("membership_applications",{...d,status:"pending"});msg("#joinMessage","تم إرسال طلب الانخراط بنجاح. سيقوم المكتب بمراجعته.");joinForm.reset();}catch(err){msg("#joinMessage",err.message,true);}});
+joinForm?.addEventListener("submit",e=>{e.preventDefault();msg("#joinMessage","تم تعليق الانخراط مؤقتاً إلى أجل تقرره الجمعية.",true);toast("الانخراط معلّق حالياً إلى أجل تقرره الجمعية");});
+function tuneImageAspect(img,maxRatio=2.25){if(!img||!img.naturalWidth||!img.naturalHeight)return;const ratio=Math.max(img.naturalWidth/img.naturalHeight,img.naturalHeight/img.naturalWidth);if(ratio>maxRatio)img.classList.add("fit-natural");}
+document.addEventListener("load",e=>{if(e.target&&e.target.tagName==="IMG")tuneImageAspect(e.target);},true);
+document.querySelectorAll("img").forEach(img=>{if(img.complete&&img.naturalWidth)tuneImageAspect(img);});
 const contactForm=$("#contactForm");
 const ASSOCIATION_WHATSAPP = ""; // يضاف رقم واتساب الجمعية بالصيغة الدولية دون + أو مسافات
 contactForm?.addEventListener("submit",e=>{e.preventDefault();const d=dataOf(contactForm);if(!ASSOCIATION_WHATSAPP){msg("#contactMessage","يلزم إعداد رقم واتساب الجمعية في إعدادات المنصة قبل استقبال الرسائل.",true);return;}const body=[`رسالة جديدة عبر منصة الجمعية`,`الاسم: ${d.name}`,`البريد الإلكتروني: ${d.contact||"غير متوفر"}`,`الموضوع: ${d.subject}`,`الرسالة: ${d.message}`].join("\n");window.open(`https://wa.me/${ASSOCIATION_WHATSAPP}?text=${encodeURIComponent(body)}`,"_blank","noopener");});
